@@ -31,7 +31,7 @@ for prompt in total_prompts:
     answer = response.choices[0].message.content
     print (f"Prompt: {prompt}\n given_token: {response.usage.prompt_tokens}\n completion_token: {response.usage.completion_tokens}\n total_token: {response.usage.total_tokens}\n  finished_token:{response.choices[0].finish_reason}\n ")
 
-# message_system = {"role": "system", "content": "You are a professional brand name suggested. so suggest one word only"}
+# message_system = {"role": "system", "content": "You are a professional brand name suggested. so suggest one word only"
 # message = {"role": role, "content": prompt}
 
 # messages = [message_system, message]

@@ -9,10 +9,15 @@ dependencies = [
     "qdrant-client>=1.20.0",
 ]
 
+  [tool.uv]
+  link-mode = "copy"
+
 [tool.uv.workspace]
 members = [
     "day1",
     "week1/day1",
     "week1/day2",
     "week1/day3",
+    "week1/day4",
+    "week1/day5",
 ]
