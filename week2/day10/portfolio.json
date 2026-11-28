@@ -1,0 +1,129 @@
+{
+  "name": "Naman Chhabra",
+  "email": "naman79820@gmail.com",
+  "phone": "+91 79820 45472",
+  "address": "Delhi NCR, India",
+  "summary": "Full-stack Software Engineer and Google Summer of Code 2026 contributor with production experience in Ruby on Rails, Angular, Node.js, and Golang. Skilled in REST APIs, third-party integrations, CI/CD, cloud deployment (AWS, Docker, Kubernetes), and system monitoring. 100+ open-source pull requests (55+ merged to production) across CircuitVerse (300k+ users); ranked #1 community contributor.",
+  "experiences": [
+    {
+      "company": "CircuitVerse",
+      "role": "Google Summer of Code 2026",
+      "Duration": "May 2026 - Aug 2026",
+      "Description": "Built a multi-tenant Organizations module using Ruby on Rails with a PostgreSQL schema, implemented role‑based access control with Pundit, created a tabbed organization dashboard with ViewComponents and Stimulus, scoped routes for tenant isolation, delivered email‑based member invitations, and authored over 30 RSpec tests across controllers, models, and policies.",
+      "skills": [
+        "Ruby on Rails",
+        "PostgreSQL",
+        "Pundit",
+        "AJAX",
+        "ViewComponents",
+        "Stimulus",
+        "RSpec",
+        "Ruby"
+      ]
+    },
+    {
+      "company": "Simplify Medtech Private Limited (SimplifyMVT)",
+      "role": "SDE Intern",
+      "Duration": "Apr 2026 - Present",
+      "Description": "Develop, test, debug, and deploy full‑stack features using Angular, Node.js, and TailwindCSS; design and maintain RESTful APIs and third‑party integrations, reducing average API response time by 30%; lead implementation and configuration for hospital clients, cutting onboarding turnaround by 40%; support system monitoring, security, backup, and disaster‑recovery operations; author technical documentation and coordinate delivery with customers and partners.",
+      "skills": [
+        "Angular",
+        "Node.js",
+        "TailwindCSS",
+        "RESTful APIs",
+        "Third‑party integrations"
+      ]
+    },
+    {
+      "company": "CircuitVerse",
+      "role": "Open Source Contributor",
+      "Duration": "Aug 2025 - Present",
+      "Description": "Authored 100+ pull requests and reviewed 70+ others across six repositories, merged 55+ into production, migrated the admin panel to Avo Admin, and developed the Community Leaderboard from scratch as the sole repository maintainer.",
+      "skills": [
+        "Ruby",
+        "Ruby on Rails",
+        "Avo Admin"
+      ]
+    }
+  ],
+  "education": [
+    "B.Tech in Computer Science & Engineering, JIMS Engineering Management Technical Campus, 2023 - 2027",
+    "Intermediate, PCM with Computer Science, Gandhi Memorial School, Jun 2023"
+  ],
+  "skills": [
+    "Ruby",
+    "Go",
+    "JavaScript",
+    "TypeScript",
+    "Python",
+    "Java",
+    "C++",
+    "SQL",
+    "PostgreSQL",
+    "MongoDB",
+    "Redis",
+    "Ruby on Rails",
+    "Next.js",
+    "React",
+    "Node.js",
+    "Express.js",
+    "Angular",
+    "TailwindCSS",
+    "FastAPI",
+    "LangGraph",
+    "Kafka",
+    "AWS",
+    "Docker",
+    "Kubernetes",
+    "Elasticsearch",
+    "Prometheus",
+    "Grafana",
+    "CI/CD",
+    "NGINX",
+    "Linux",
+    "Git",
+    "REST APIs"
+  ],
+  "projects": [
+    {
+      "name": "PR Sentinel: Multi-Agent Code Reviewer",
+      "description": "A multi‑agent GitHub pull request reviewer built with LangGraph that routes changed files to three parallel LLM reviewers (security, logic, tests) and aggregates findings into a draft review, featuring a human‑in‑the‑loop approval gate and a custom MCP server exposing GitHub tools with secure token verification.",
+      "tech_stack": [
+        "Python",
+        "LangGraph",
+        "MCP",
+        "FastAPI",
+        "SQLite",
+        "Prometheus",
+        "Grafana"
+      ],
+      "highlights": [
+        "Built a multi-agent GitHub pull request reviewer in LangGraph: a planner routes changed files to three parallel LLM reviewers (security, logic, tests), and an aggregator merges their findings into a draft review.",
+        "Designed a human-in-the-loop approval gate using LangGraph interrupts and a SQLite checkpointer so paused runs survive restarts; a custom MCP server exposes 6 GitHub tools and blocks posting without an HMAC-signed, PR-scoped approval token.",
+        "Added a FastAPI webhook service with signature verification, Prometheus/Grafana metrics, and Langfuse tracing; a labelled eval suite exposed a diff-anchoring bug whose fix raised recall from 0.55 to 0.67, backed by 500+ pytest tests."
+      ],
+      "link": null
+    },
+    {
+      "name": "Distributed Task Scheduler",
+      "description": "A distributed task scheduler with a microservices architecture using Golang, Kafka, and Redis, featuring a priority‑based PostgreSQL job queue, delayed execution, retries, fault tolerance, and deployment on AWS EC2 with Docker Compose and NGINX.",
+      "tech_stack": [
+        "Golang",
+        "Kafka",
+        "Redis",
+        "Elasticsearch",
+        "Prometheus",
+        "Kubernetes",
+        "PostgreSQL",
+        "Docker",
+        "NGINX",
+        "AWS"
+      ],
+      "highlights": [
+        "Engineered a distributed task scheduler with a microservices architecture using Golang, Kafka, and Redis with a priority-based PostgreSQL job queue supporting delayed execution, retries, and fault tolerance; deployed on AWS EC2 with Docker Compose and NGINX.",
+        "Integrated Prometheus, Grafana, and Elasticsearch for real-time monitoring, alerting, and performance metrics, enhancing end-to-end system observability."
+      ],
+      "link": null
+    }
+  ]
+}
