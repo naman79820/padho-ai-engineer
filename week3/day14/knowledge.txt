@@ -1,0 +1,130 @@
+NOVATECH SOLUTIONS PVT. LTD. - EMPLOYEE LEAVE POLICY
+(Fictional company - sample knowledge base for testing)
+Effective from: 1 January 2026
+Policy owner: Human Resources Department
+Applies to: All full-time permanent employees in India
+
+------------------------------------------------------------
+SECTION 1: LEAVE YEAR AND GENERAL RULES
+------------------------------------------------------------
+The leave year at NovaTech Solutions runs from 1 January to 31 December. Leave is credited to employees on a monthly basis on the first working day of each month. Employees who join in the middle of the year receive leave on a pro-rata basis, calculated from their date of joining.
+
+All leave must be applied for through the HR portal "NovaHR" and approved by the employee's reporting manager. Leave taken without approval will be treated as unauthorised absence and marked as Loss of Pay (LOP).
+
+Weekends (Saturday and Sunday) and company holidays that fall between leave days are not counted as leave, except in the case of continuous leave longer than 10 working days, where intervening weekends are counted.
+
+------------------------------------------------------------
+SECTION 2: EARNED LEAVE / PRIVILEGE LEAVE (EL)
+------------------------------------------------------------
+Every employee is entitled to 18 days of Earned Leave per year, credited at 1.5 days per month.
+
+Earned Leave must be applied for at least 7 days in advance for leave of up to 3 days, and at least 15 days in advance for leave longer than 3 days.
+
+A maximum of 5 consecutive working days of Earned Leave can be approved by the reporting manager. Earned Leave longer than 5 consecutive working days requires additional approval from the department head.
+
+Carry forward: Up to 30 days of unused Earned Leave can be carried forward to the next year. Any balance above 30 days lapses on 31 December.
+
+Encashment: Employees can encash up to 10 days of Earned Leave once per year, in the month of March. Encashment is calculated on the basic salary. At the time of resignation or retirement, the full accumulated Earned Leave balance (up to 30 days) is encashed in the final settlement.
+
+Employees on probation (the first 6 months) earn Earned Leave but can use a maximum of 3 days during the probation period.
+
+------------------------------------------------------------
+SECTION 3: SICK LEAVE (SL)
+------------------------------------------------------------
+Every employee is entitled to 10 days of Sick Leave per year. Sick Leave cannot be carried forward and cannot be encashed. Any unused Sick Leave lapses at the end of the year.
+
+Sick Leave can be applied for on the same day by informing the reporting manager before 10:00 AM by phone, email or Slack, and must be updated in NovaHR within 2 working days of returning to work.
+
+A medical certificate from a registered doctor is required for Sick Leave longer than 2 consecutive days.
+
+If an employee has used all their Sick Leave, any further sick days will be deducted from their Earned Leave balance. If Earned Leave is also exhausted, the days will be treated as Loss of Pay.
+
+------------------------------------------------------------
+SECTION 4: CASUAL LEAVE (CL)
+------------------------------------------------------------
+Every employee is entitled to 6 days of Casual Leave per year for personal or urgent matters.
+
+Casual Leave can be taken for a maximum of 2 consecutive days at a time. Casual Leave cannot be combined with Earned Leave in the same stretch.
+
+Casual Leave cannot be carried forward and cannot be encashed.
+
+------------------------------------------------------------
+SECTION 5: MATERNITY LEAVE
+------------------------------------------------------------
+Female employees who have worked with NovaTech for at least 80 days in the 12 months before their expected delivery date are eligible for 26 weeks of paid Maternity Leave for their first two children. For the third child onwards, Maternity Leave is 12 weeks.
+
+Up to 8 weeks of Maternity Leave can be taken before the expected delivery date.
+
+Employees adopting a child below 3 months of age, and commissioning mothers (surrogacy), are entitled to 12 weeks of paid Maternity Leave from the date the child is handed over.
+
+After Maternity Leave ends, employees can request to work from home for up to 3 additional months, subject to the nature of their role and manager approval.
+
+------------------------------------------------------------
+SECTION 6: PATERNITY LEAVE
+------------------------------------------------------------
+Male employees are entitled to 10 working days of paid Paternity Leave. Paternity Leave must be taken within 3 months of the child's birth or adoption and can be split into a maximum of two parts.
+
+------------------------------------------------------------
+SECTION 7: BEREAVEMENT LEAVE
+------------------------------------------------------------
+Employees are entitled to 5 working days of paid Bereavement Leave in the event of the death of an immediate family member. Immediate family includes spouse, children, parents, siblings and parents-in-law.
+
+For the death of grandparents, employees are entitled to 2 working days of Bereavement Leave.
+
+Bereavement Leave does not require advance approval but must be updated in NovaHR within 5 working days of returning to work.
+
+------------------------------------------------------------
+SECTION 8: MARRIAGE LEAVE
+------------------------------------------------------------
+Employees are entitled to 5 working days of paid Marriage Leave for their own wedding. This can be availed only once during their employment with NovaTech. Marriage Leave must be applied for at least 30 days in advance and taken within 1 month of the wedding date.
+
+------------------------------------------------------------
+SECTION 9: COMPENSATORY OFF (COMP-OFF)
+------------------------------------------------------------
+Employees who are asked by their manager to work on a weekend or company holiday are eligible for one Compensatory Off for each full day worked (minimum 8 hours). Working half a day (minimum 4 hours) earns half a Comp-Off.
+
+Comp-Off must be used within 60 days of being earned, after which it lapses. Comp-Off cannot be encashed.
+
+Comp-Off is only granted if the weekend or holiday work was pre-approved by the manager in NovaHR.
+
+------------------------------------------------------------
+SECTION 10: LOSS OF PAY (LOP) / UNPAID LEAVE
+------------------------------------------------------------
+Employees who have exhausted all applicable leave can apply for unpaid leave (Loss of Pay) of up to 30 days per year, with approval from the department head and HR.
+
+Unpaid leave longer than 30 days is considered a Sabbatical and is covered under Section 11.
+
+Salary deduction for one day of LOP is calculated as: (Monthly Gross Salary / Number of calendar days in that month).
+
+------------------------------------------------------------
+SECTION 11: SABBATICAL LEAVE
+------------------------------------------------------------
+Employees who have completed 5 years of continuous service can apply for an unpaid Sabbatical of 1 to 6 months for higher studies, personal health, or family reasons.
+
+Sabbatical requests must be submitted at least 60 days in advance and require approval from the department head and the HR Director. The employee's job role is protected during the Sabbatical, but annual appraisal for that year will be adjusted on a pro-rata basis.
+
+------------------------------------------------------------
+SECTION 12: COMPANY HOLIDAYS
+------------------------------------------------------------
+NovaTech observes 10 fixed company holidays per year, which include Republic Day (26 January), Independence Day (15 August), Gandhi Jayanti (2 October), Diwali, Holi, and Christmas. The full holiday calendar is published in NovaHR every December for the following year.
+
+In addition, each employee can choose 2 Optional Holidays per year from a published list of regional and religious festivals (for example, Eid, Pongal, Onam, Guru Nanak Jayanti, Durga Puja). Optional Holidays must be applied for at least 7 days in advance and do not carry forward.
+
+------------------------------------------------------------
+SECTION 13: WORK FROM HOME (WFH)
+------------------------------------------------------------
+Work From Home is not counted as leave. Employees can work from home for up to 8 days per month with manager approval. WFH must be marked in NovaHR the day before, except in emergencies.
+
+WFH cannot be used during the notice period without HR approval.
+
+------------------------------------------------------------
+SECTION 14: LEAVE DURING NOTICE PERIOD
+------------------------------------------------------------
+The notice period at NovaTech is 60 days. During the notice period, employees cannot use Earned Leave or Casual Leave, except Sick Leave supported by a medical certificate. Any unapproved leave during the notice period will extend the last working day by the same number of days.
+
+------------------------------------------------------------
+SECTION 15: CONTACT AND QUERIES
+------------------------------------------------------------
+For any questions about this leave policy, employees can contact the HR helpdesk at hr-help@novatech.example or raise a ticket in NovaHR under "Leave Queries". The HR helpdesk responds within 2 working days.
+
+This policy is reviewed every year by the HR department. NovaTech reserves the right to change this policy with 30 days' notice to employees.
