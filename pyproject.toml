@@ -26,6 +26,5 @@ members = [
     "week2/day10",
     "week3/day12",
     "week3/day14",
-    "week4/langgraph",
     "week4/day15",
 ]
