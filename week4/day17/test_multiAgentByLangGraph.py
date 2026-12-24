@@ -1,4 +1,4 @@
-"""Run:            uv run --package day16 pytest week4 -v
+"""Run:            uv run --package day16 pytest week4/day17 -v
 With real Groq:   set RUN_LIVE=1 first
 """
 
